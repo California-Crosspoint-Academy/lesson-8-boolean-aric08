@@ -1,3 +1,5 @@
+//// remember to write your name
+
 public class Lesson8 {
     public static void main (String[] args) {
         //1 
@@ -5,16 +7,16 @@ public class Lesson8 {
         double c = 2345.19, v = 157.03;
         boolean a = false, s = true;
         boolean gus = (x > 0) && (c == v);
-        System.out.println(!gus);
+        System.out.println(!gus); //// you need to commit your answer
         //2
-        System.out.println(a || s);
+        System.out.println(a || s); //// you need to commit your answer
         //3
-        System.out.println(((-1 * x) > 0) && !a);
+        System.out.println(((-1 * x) > 0) && !a); //// you need to commit your answer
         //4
         boolean r = z == x;
-        System.out.println(r || false);
+        System.out.println(r || false); //// you need to commit your answer
         //5
-        System.out.println(z != x);
+        System.out.println(z != x); //// you need to commit your answer
 
         // 6
         // first column
@@ -42,7 +44,7 @@ public class Lesson8 {
         System.out.println(kDog);
 
         //11
-        kDog = !(a == b);
+        kDog = !(a == b); //// boolean kDog
         //12
         boolean result = (5 > 2) && (3 < 10); 
         System.out.println(result); 
